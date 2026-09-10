@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Learnova</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_ai_tutor">AI Tutor</string>
+    <string name="nav_vocab">Vocab</string>
+    <string name="nav_profile">Profile</string>
+    <string name="server_url_hint">Backend Server URL (e.g. http://10.0.2.2:5001/)</string>
+</resources>

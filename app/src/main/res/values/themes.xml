@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Learnova" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/tm_primary</item>
+        <item name="colorOnPrimary">@color/tm_on_primary</item>
+        <item name="colorPrimaryContainer">@color/tm_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/tm_on_primary_container</item>
+        <item name="colorSecondary">@color/tm_secondary</item>
+        <item name="colorOnSecondary">@color/tm_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/tm_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/tm_on_secondary_container</item>
+        <item name="colorTertiary">@color/tm_tertiary</item>
+        <item name="android:colorBackground">@color/tm_background</item>
+        <item name="colorSurface">@color/tm_surface</item>
+        <item name="colorSurfaceVariant">@color/tm_surface_variant</item>
+        <item name="colorOnSurface">@color/tm_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/tm_on_surface_variant</item>
+        <item name="colorOutline">@color/tm_outline</item>
+        <item name="colorError">@color/tm_error</item>
+        <item name="colorOnError">@color/tm_on_error</item>
+        <item name="android:statusBarColor">@color/tm_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="CircleImageView">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

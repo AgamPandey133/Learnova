@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tm_primary">#10B981</color>
+    <color name="tm_primary_dark">#059669</color>
+    <color name="tm_on_primary">#FFFFFF</color>
+    <color name="tm_primary_container">#D1FAE5</color>
+    <color name="tm_on_primary_container">#064E3B</color>
+
+    <color name="tm_secondary">#6366F1</color>
+    <color name="tm_on_secondary">#FFFFFF</color>
+    <color name="tm_secondary_container">#E0E7FF</color>
+    <color name="tm_on_secondary_container">#312E81</color>
+
+    <color name="tm_tertiary">#F59E0B</color>
+    <color name="tm_background">#F8FAFC</color>
+    <color name="tm_surface">#FFFFFF</color>
+    <color name="tm_surface_variant">#F1F5F9</color>
+    <color name="tm_on_surface">#0F172A</color>
+    <color name="tm_on_surface_variant">#64748B</color>
+    <color name="tm_outline">#E2E8F0</color>
+
+    <color name="tm_error">#EF4444</color>
+    <color name="tm_on_error">#FFFFFF</color>
+    <color name="tm_success">#22C55E</color>
+    <color name="tm_warning">#F59E0B</color>
+
+    <color name="tm_chat_sent">#10B981</color>
+    <color name="tm_chat_received">#F1F5F9</color>
+</resources>
